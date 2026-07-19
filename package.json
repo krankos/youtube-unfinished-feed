@@ -1,0 +1,9 @@
+{
+  "name": "youtube-unfinished-feed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-browser (Chrome + Firefox) WebExtension that replaces the YouTube home feed with unfinished history and Watch Later videos.",
+  "scripts": {
+    "test": "node tests/parser.test.js"
+  }
+}

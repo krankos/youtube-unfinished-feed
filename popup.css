@@ -1,0 +1,116 @@
+:root {
+  color-scheme: light dark;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 280px;
+}
+
+main {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 18px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+p {
+  color: #666;
+  font-size: 12px;
+  line-height: 1.35;
+  margin: 4px 0 0;
+}
+
+.row {
+  align-items: center;
+  display: flex;
+  font-size: 14px;
+  justify-content: space-between;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.group {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+}
+
+.group legend {
+  color: #666;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.option {
+  align-items: center;
+  display: flex;
+  font-size: 14px;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.option input {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+input[type="number"] {
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font: inherit;
+  padding: 8px;
+  width: 100%;
+}
+
+button {
+  background: #cc0000;
+  border: 0;
+  border-radius: 999px;
+  color: white;
+  cursor: pointer;
+  font: 700 14px/1 Arial, sans-serif;
+  min-height: 36px;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+@media (prefers-color-scheme: dark) {
+  p {
+    color: #aaa;
+  }
+
+  input[type="number"] {
+    background: #202020;
+    border-color: #444;
+    color: #fff;
+  }
+
+  .group {
+    border-color: #444;
+  }
+
+  .group legend {
+    color: #aaa;
+  }
+}

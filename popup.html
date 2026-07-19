@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="popup.css">
+    <title>YouTube Unfinished Feed</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>YouTube Queue</h1>
+        <p id="status">Loading...</p>
+      </header>
+
+      <label class="row">
+        <span>Show unfinished feed</span>
+        <input id="enabled" type="checkbox">
+      </label>
+
+      <fieldset class="group">
+        <legend>Display mode</legend>
+        <label class="option">
+          <input type="radio" name="displayMode" value="replace">
+          <span>Replace home feed</span>
+        </label>
+        <label class="option">
+          <input type="radio" name="displayMode" value="section">
+          <span>Continue watching shelf on top</span>
+        </label>
+      </fieldset>
+
+      <fieldset class="group">
+        <legend>Show from</legend>
+        <label class="option">
+          <input id="sourceHistory" type="checkbox">
+          <span>History (unfinished)</span>
+        </label>
+        <label class="option">
+          <input id="sourceWatchLater" type="checkbox">
+          <span>Watch Later</span>
+        </label>
+      </fieldset>
+
+      <label class="field">
+        <span>Max videos</span>
+        <input id="maxItems" type="number" min="6" max="80" step="1">
+      </label>
+
+      <button id="refresh" type="button">Refresh now</button>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
